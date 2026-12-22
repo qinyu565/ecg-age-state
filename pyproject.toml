@@ -1,0 +1,33 @@
+[project]
+name = "ecg-age-state"
+version = "1.0.0"
+description = "Synthetic, physiological, and pharmacological perturbation benchmarks and counterfactual dissection for AI-ECG age models."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.13"
+authors = [
+    { name = "Wubin Zhang" },
+    { name = "Mingjie Wang" },
+    { name = "Wenjie Cai", email = "wjcai@usst.edu.cn" },
+]
+keywords = ["electrocardiography", "AI-ECG", "biological age", "explainable AI", "counterfactual dissection", "Shapley attribution"]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "torch>=2.2",
+    "wfdb>=4.1",
+    "matplotlib>=3.8",
+    "Pillow>=10.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ecg_age_state"]

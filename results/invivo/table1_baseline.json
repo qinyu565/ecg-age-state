@@ -1,0 +1,45 @@
+{
+  "generated_utc": "2026-11-28T02:11:00+00:00",
+  "git_head": "fb8e1097bab1f7b003281f928d47f8a3ff7ea115",
+  "script_sha256": "c3a9f3f587cba33ca428b41378b569ad7af3ba8dcdb12b182eb53fde842a2512",
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "checks": {
+    "ptbxl_fold10_II": {
+      "n_common": 465,
+      "n_table_rows": 566,
+      "max_abs_diff_age_vs_arrays": 0.0,
+      "max_abs_diff_a_vs_arrays_ms": 7.105427357601002e-15
+    },
+    "ptbxl_fold10_V5": {
+      "n_common": 474,
+      "n_table_rows": 567,
+      "max_abs_diff_age_vs_arrays": 0.0,
+      "max_abs_diff_a_vs_arrays_ms": 7.105427357601002e-15
+    },
+    "chapman_II": {
+      "n_common": 3513,
+      "n_table_rows": 4457,
+      "max_abs_diff_age_vs_arrays": 0.0,
+      "max_abs_diff_a_vs_arrays_ms": 7.105427357601002e-15
+    },
+    "chapman_V5": {
+      "n_common": 3318,
+      "n_table_rows": 4466,
+      "max_abs_diff_age_vs_arrays": 0.0,
+      "max_abs_diff_a_vs_arrays_ms": 7.105427357601002e-15
+    }
+  },
+  "half_width_mean_sd_ms": {
+    "PTBXL_II": "44.2 ± 6.6",
+    "PTBXL_V5": "44.1 ± 5.9",
+    "Chapman_II": "48.0 ± 7.5",
+    "Chapman_V5": "47.6 ± 7.4"
+  },
+  "n_cells_compared": 53,
+  "mismatches": [],
+  "matches_draft": true
+}

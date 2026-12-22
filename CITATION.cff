@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or analysis framework, please cite the accompanying manuscript."
+title: "Not a Static Clock: Synthetic, Physiological, and Pharmacological Perturbations Reveal State Dependence of Artificial Intelligence-Estimated Electrocardiographic Age"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/qinyu565/ecg-age-state"
+authors:
+  - family-names: Zhang
+    given-names: Wubin
+    affiliation: "School of Health Science and Engineering, University of Shanghai for Science and Technology, Shanghai, China"
+  - family-names: Wang
+    given-names: Mingjie
+    affiliation: "School of Basic Medical Sciences, Fudan University, Shanghai, China"
+  - family-names: Cai
+    given-names: Wenjie
+    email: wjcai@usst.edu.cn
+    affiliation: "School of Health Science and Engineering, University of Shanghai for Science and Technology, Shanghai, China"
+license: MIT
+keywords:
+  - artificial intelligence
+  - deep learning
+  - electrocardiography
+  - aging
+  - ventricular repolarization
+  - counterfactual dissection

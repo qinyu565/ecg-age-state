@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw ECG datasets (download separately from PhysioNet / institutional request)
+data/
+
+# Model checkpoints (download release bundle / Zenodo or train from scratch)
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Intermediate caches and freshly generated outputs
+cache/
+outputs/
+*.log
+*.tmp

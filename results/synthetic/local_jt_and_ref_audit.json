@@ -1,0 +1,318 @@
+{
+  "local_vs_wholebeat_JT": {
+    "PTB-XL": {
+      "II": {
+        "O": {
+          "median_abs_by_level_ms": [
+            1.5445,
+            1.1536,
+            0.825,
+            0.5187,
+            0.2413,
+            0.1205,
+            0.1165,
+            0.2312,
+            0.4329,
+            0.6458,
+            0.8331,
+            1.0087
+          ],
+          "max_over_levels_ms": 1.5445,
+          "n_records": 568,
+          "n_finite_cells": 6729
+        },
+        "B": {
+          "median_abs_by_level_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_over_levels_ms": 0.0,
+          "n_records": 568,
+          "n_finite_cells": 6683
+        }
+      },
+      "V5": {
+        "O": {
+          "median_abs_by_level_ms": [
+            1.4241,
+            1.1774,
+            0.8806,
+            0.5488,
+            0.2564,
+            0.1253,
+            0.1223,
+            0.2383,
+            0.4708,
+            0.6874,
+            0.8672,
+            1.0366
+          ],
+          "max_over_levels_ms": 1.4241,
+          "n_records": 568,
+          "n_finite_cells": 6766
+        },
+        "B": {
+          "median_abs_by_level_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_over_levels_ms": 0.0,
+          "n_records": 568,
+          "n_finite_cells": 6705
+        }
+      }
+    },
+    "Chapman": {
+      "II": {
+        "O": {
+          "median_abs_by_level_ms": [
+            1.2284,
+            0.9158,
+            0.636,
+            0.3972,
+            0.1834,
+            0.088,
+            0.0859,
+            0.1709,
+            0.3412,
+            0.4978,
+            0.6499,
+            0.8007
+          ],
+          "max_over_levels_ms": 1.2284,
+          "n_records": 4471,
+          "n_finite_cells": 52596
+        },
+        "B": {
+          "median_abs_by_level_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_over_levels_ms": 0.0,
+          "n_records": 4471,
+          "n_finite_cells": 52079
+        }
+      },
+      "V5": {
+        "O": {
+          "median_abs_by_level_ms": [
+            1.1966,
+            0.9154,
+            0.6611,
+            0.4199,
+            0.2038,
+            0.1002,
+            0.0987,
+            0.1953,
+            0.3884,
+            0.5731,
+            0.7571,
+            0.9362
+          ],
+          "max_over_levels_ms": 1.1966,
+          "n_records": 4471,
+          "n_finite_cells": 52917
+        },
+        "B": {
+          "median_abs_by_level_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_over_levels_ms": 0.0,
+          "n_records": 4471,
+          "n_finite_cells": 52059
+        }
+      }
+    }
+  },
+  "reference_limits": {
+    "PTB-XL": {
+      "II": {
+        "n_reference_self": 566,
+        "n_reference_large": 4425,
+        "half_width_abs95_ms": [
+          32.2,
+          58.93
+        ],
+        "half_width_abs99_ms": [
+          28.03,
+          72.43
+        ],
+        "half_width_resid95_ms": [
+          -11.58,
+          13.22
+        ],
+        "half_width_resid99_ms": [
+          -18.18,
+          21.16
+        ],
+        "JT_abs95_ms": [
+          254.25,
+          361.75
+        ],
+        "JT_abs99_ms": [
+          238.0,
+          391.52
+        ],
+        "JT_resid95_ms": [
+          -34.33,
+          39.5
+        ],
+        "JT_resid99_ms": [
+          -46.12,
+          55.14
+        ]
+      },
+      "V5": {
+        "n_reference_self": 567,
+        "n_reference_large": 4423,
+        "half_width_abs95_ms": [
+          33.65,
+          58.58
+        ],
+        "half_width_abs99_ms": [
+          28.27,
+          70.74
+        ],
+        "half_width_resid95_ms": [
+          -10.3,
+          12.13
+        ],
+        "half_width_resid99_ms": [
+          -14.95,
+          20.75
+        ],
+        "JT_abs95_ms": [
+          254.3,
+          361.7
+        ],
+        "JT_abs99_ms": [
+          238.0,
+          391.56
+        ],
+        "JT_resid95_ms": [
+          -34.36,
+          39.47
+        ],
+        "JT_resid99_ms": [
+          -46.15,
+          55.13
+        ]
+      }
+    },
+    "Chapman": {
+      "II": {
+        "n_reference_self": 4457,
+        "n_reference_large": 4457,
+        "half_width_abs95_ms": [
+          33.71,
+          67.13
+        ],
+        "half_width_abs99_ms": [
+          26.93,
+          77.23
+        ],
+        "half_width_resid95_ms": [
+          -12.97,
+          13.48
+        ],
+        "half_width_resid99_ms": [
+          -19.85,
+          21.56
+        ],
+        "JT_abs95_ms": [
+          248.0,
+          348.0
+        ],
+        "JT_abs99_ms": [
+          232.0,
+          364.0
+        ],
+        "JT_resid95_ms": [
+          -33.85,
+          39.51
+        ],
+        "JT_resid99_ms": [
+          -44.07,
+          52.95
+        ]
+      },
+      "V5": {
+        "n_reference_self": 4466,
+        "n_reference_large": 4466,
+        "half_width_abs95_ms": [
+          33.65,
+          68.51
+        ],
+        "half_width_abs99_ms": [
+          27.99,
+          79.05
+        ],
+        "half_width_resid95_ms": [
+          -11.97,
+          12.9
+        ],
+        "half_width_resid99_ms": [
+          -18.09,
+          21.42
+        ],
+        "JT_abs95_ms": [
+          248.0,
+          348.0
+        ],
+        "JT_abs99_ms": [
+          232.0,
+          364.0
+        ],
+        "JT_resid95_ms": [
+          -33.83,
+          39.51
+        ],
+        "JT_resid99_ms": [
+          -44.06,
+          52.95
+        ]
+      }
+    }
+  }
+}

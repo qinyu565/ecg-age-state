@@ -1,0 +1,37 @@
+{
+  "definition": "Baseline SB8 mean absolute error (MAE) aggregated at participant level from per-ECG predictions.",
+  "groups": [
+    "II_CNN_all",
+    "II_CNN_healthy",
+    "II_ResNet_all",
+    "II_ResNet_healthy",
+    "V5_CNN_all",
+    "V5_CNN_healthy",
+    "V5_ResNet_all",
+    "V5_ResNet_healthy"
+  ],
+  "ECGRDVQ": {
+    "n_baseline_ecgs": 327,
+    "n_participants": 22,
+    "ecg_level": {
+      "mae": 9.182446708099558,
+      "bias": 6.970626650144565
+    },
+    "participant_mean": {
+      "mae": 8.90641563905008,
+      "bias": 6.976938751339912
+    }
+  },
+  "ECGDMMLD": {
+    "n_baseline_ecgs": 303,
+    "n_participants": 22,
+    "ecg_level": {
+      "mae": 6.498624295537228,
+      "bias": 4.644430901105254
+    },
+    "participant_mean": {
+      "mae": 6.859379863754066,
+      "bias": 5.453456346931482
+    }
+  }
+}

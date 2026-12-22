@@ -1,0 +1,44 @@
+{
+  "dataset": "ECGDMMLD (PhysioNet v1.0.0, NCT02308748)",
+  "locked_before_waveform_inference": true,
+  "official_lima_scale": 2.0,
+  "n_boot": 2000,
+  "seed": 42,
+  "baseline_tpt_h": -0.5,
+  "windows": {
+    "block1_alone_h": [1.5, 2.0, 2.5, 3.0],
+    "block2_mid_h": [6.5, 7.0, 7.5, 8.0],
+    "block3_peak_h": [12.0, 12.5, 13.0, 13.5],
+    "dofetilide_peak_h": 13.0,
+    "dofetilide_mid_peak_h": 7.5,
+    "moxifloxacin_alone_peak_h": 7.0,
+    "diltiazem_peak_h": 12.5,
+    "placebo_afternoon_primary_h": [6.5, 7.0],
+    "placebo_afternoon_full_h": [6.5, 7.0, 7.5, 8.0],
+    "washout_return_h": 24.0
+  },
+  "thresholds": {
+    "singlebeat_ccc_target": 0.70,
+    "lima_obs_over_synth_ratio_max": 0.60,
+    "placebo_return_equiv_margin_years": 1.0,
+    "placebo_return_ci_percent": 90,
+    "placebo_jt_pr_fraction_min": 0.50,
+    "placebo_jt_pr_curve_r_min": 0.70,
+    "alpha": 0.05
+  },
+  "primary_holm_family": [
+    "P1_dof_13h_singlebeat_gt0",
+    "P1_dof_13h_lima_minus_singlebeat_lt0",
+    "P1_dof_13h_lima_obs_minus_synth_lt0",
+    "P4_placebo_6p5_7h_lima_lt0"
+  ],
+  "secondary_family": [
+    "P1_dof_block3_mean",
+    "P1_moxi_7h_alone",
+    "P2_mexi_plus_dof_vs_dof_block3",
+    "P2_lido_plus_dof_vs_dof_block3",
+    "P3_moxi_dilt_block3_vs_block2",
+    "P4_placebo_24h_equivalence",
+    "P4_placebo_jt_pr_external_prediction"
+  ]
+}

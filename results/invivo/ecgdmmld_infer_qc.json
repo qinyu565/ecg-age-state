@@ -1,0 +1,79 @@
+{
+  "smoke": false,
+  "no_own": false,
+  "scale": 2.0,
+  "lima_weights_sha256": "6d649c0323b36fa0d7a33119cd61a049d2bbc24f860205ec8bc48098726ef40b",
+  "n_ecgs": 4211,
+  "n_subjects": 22,
+  "beat_ok": 4211,
+  "bad_pr_cleaned": 0,
+  "len_400_counts": {
+    "4000": 4211
+  },
+  "own_model_groups": [
+    "II_CNN_all",
+    "II_CNN_healthy",
+    "II_ResNet_all",
+    "II_ResNet_healthy",
+    "V5_CNN_all",
+    "V5_CNN_healthy",
+    "V5_ResNet_all",
+    "V5_ResNet_healthy"
+  ],
+  "ctrl_models": [
+    "ctrl_PR_Int_Global_II",
+    "ctrl_QRS_Dur_Global_II",
+    "ctrl_QT_Int_Global_II"
+  ],
+  "archive_qc": {
+    "n_csv": 4211,
+    "n_found_hea": 4211,
+    "n_missing": 0,
+    "sample_fs": [
+      1000.0
+    ],
+    "sample_shapes": [
+      [
+        12,
+        10000
+      ]
+    ],
+    "sample_units": [
+      [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ]
+    ],
+    "sample_leads": [
+      [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ]
+    ],
+    "sample_sha256_pass": 60,
+    "sample_sha256_total": 60
+  },
+  "elapsed_s": 86.6,
+  "torch": "2.14.1",
+  "threads": 4
+}

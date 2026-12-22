@@ -1,0 +1,19 @@
+# Sanitized Aggregate Results (`results/`)
+
+This directory contains **aggregate cohort-level summaries and anonymized plotting inputs only**. It enables peer reviewers to reproduce all main figures (Graphic Abstract, Figures 1–6), supplemental figures (Figures S1–S3), and numerical verification tables in seconds without downloading external waveform databases or model weights.
+
+## Privacy and Data Governance
+
+- **No raw 10-second ECG waveforms** from PTB-XL, Chapman, ECGRDVQ, ECGDMMLD, or USSTDB are stored here.
+- **No participant-level tables, record identifiers (`ecg_id` / subject IDs), dates, or clinical metadata** are included.
+- All JSON files contain group-level summary statistics (means, SDs, percentiles, bootstrap confidence intervals, Holm-adjusted *P* values, and cohort counts) produced by the pipeline scripts under [`scripts/`](../scripts/), except `figure_inputs/fig1_beat_II.json`, which stores only de-identified fiducials and synthetic half-width measurements for the Figure 1 demonstration beat.
+- The two small `.npz` files under `figure_inputs/` contain only (i) a single de-identified representative median beat from the public PTB-XL fold 10 healthy sample with its 12 synthetically edited curves (`fig1_beat_II.npz`, illustrating the T-wave upslope half-width editing operator in Figure 1, with record identifier removed) and (ii) cohort-averaged T-wave curves (`fig6d_mean_beats.npz`, plotting the paired group-mean amplitude-matched lead V5 waveforms for each combination arm versus its own placebo in Figure 6D).
+
+## Directory Map
+
+| Subdirectory | Contents | Used By |
+| --- | --- | --- |
+| `synthetic/` | 31 aggregate JSON summaries covering single-lead baseline validation (`single_lead_run_summaries.json`), PTB-XL fold 9/10 and Chapman 12-level upslope half-width grids (`ptbxl_fold9_platform.json`, `ptbxl_fold10_dose_grid.json`, `chapman_dose_grid.json`), paired custom-vs-12SL delineation bridge (`ptbxl_fold9_delineation_bridge.json`, `ptbxl_fold9_repro_12sl.json`), three-segment additivity and tail controls (`three_segment_*.json`), public 12-lead Lima raw 10-s half-width and uniform JT benchmarks at official ×2 voltage scale (`lima_*_x2_*.json`, `lima_jt_own_*.json`, `lima_halfwidth_tile_*.json`), and healthy 95% reference-range audits (`healthy_reference_percentiles.json`, `in_distribution_audit.json`, `local_jt_and_ref_audit.json`). | Figures 2, 3, 4, S1, S2, S3; Tables 2, S1–S5 |
+| `invivo/` | 10 aggregate JSON summaries covering baseline cohort characteristics (`table1_baseline.json`), ECGRDVQ and ECGDMMLD drug-trial in vivo and baseline-synthetic analyses (`ecgrdvq_pilot_x2.json`, `ecgrdvq_synth_x2.json`, `ecgdmmld_results.json`, `ecgdmmld_infer_qc.json`, `ecgdmmld_synth_qc.json`), harmonized cross-trial recomputation including placebo afternoon trajectories (`invivo_recompute.json`), USSTDB rest-vs-squat summary (`usstdb_summary.json`), and supplemental summary tables (`supplement_extra.json`, `supplement_tables_extra.json`). | Graphic Abstract; Figures 5, 6, S1; Tables 1, 3, S6–S8 |
+| `dissection/` | 3 aggregate JSON summaries covering exact raised-cosine segment-swap Shapley decomposition for USSTDB squats (3-block) and ECGDMMLD combination contrasts (6-segment) (`segment_swap_results.json`), T-wave internal counterfactual dissection separating pure amplitude, pure timing shift, and amplitude-matched shape swapping (`mechanism_deepdive.json`), and fixed-window beat-clamping sensitivity (`fixed_window_sensitivity.json`). | Graphic Abstract; Figures 5, 6; Tables 4, S9–S10 |
+| `figure_inputs/` | Anonymized curve inputs required solely for schematic/waveform panels: `fig1_beat_II.npz` + `fig1_beat_II.json` (Figure 1B–D demonstration), `fig6d_mean_beats.npz` (Figure 6D group-mean amplitude-matched T-wave traces), and `Figure_4_source_data.csv` (aggregate curve coordinates for Figure 4). | Graphic Abstract; Figures 1, 4, 6 |
